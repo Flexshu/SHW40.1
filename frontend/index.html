@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Students</title>
+    <link rel="stylesheet" href="./index.css">
+</head>
+<body>
+    <h2>Students</h2>
+
+    <div id="form-section">
+        <input type="text" id="input-name" placeholder="Name">
+        <input type="text" id="input-email" placeholder="Email">
+        <button id="btn-submit" onclick="submit_form()">Add</button>
+        <button id="btn-cancel" onclick="cancel_edit()" style="display:none">Cancel</button>
+    </div>
+
+    <div id="search-section">
+        <input type="number" id="input-search-id" placeholder="Search by ID">
+        <button onclick="search_by_id()">Search</button>
+        <button onclick="get_students()">Show all</button>
+    </div>
+
+    <div id="students"></div>
+
+    <script src="./index.js"></script>
+</body>
+</html>
